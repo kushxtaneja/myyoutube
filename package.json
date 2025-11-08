@@ -1,0 +1,15 @@
+{
+  "name": "kids-safe-youtube",
+  "version": "1.0.0",
+  "description": "A kid-friendly YouTube app with parental controls",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx http-server -p 3000 -o"
+  },
+  "keywords": ["youtube", "kids", "parental-controls"],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  }
+}
